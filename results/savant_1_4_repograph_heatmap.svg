@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="580" viewBox="0 0 954 580">
+<rect width="100%" height="100%" fill="#0f172a" rx="12"/>
+<text x="24" y="34" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">RepoGraph-4M: SubQ Savant 1.4 Whole-Repo AST Benchmark (109.0M Tokens)</text>
+<text x="24" y="56" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12">Models: subq-savant-1.4  •  Total Tokens: 109,008,678 (109.01M)  •  Mean F1: 85.5%  •  Exact Match: 46.8%</text>
+<text x="286" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11" font-weight="600">reverse_import_blast</text>
+<text x="438" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11" font-weight="600">symbol_importers</text>
+<text x="590" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11" font-weight="600">env_var_audit</text>
+<text x="742" y="82" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11" font-weight="600">top_hub_modules</text>
+<text x="874" y="82" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Repo F1</text>
+<text x="196" y="124" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">httpx (145K)</text>
+<rect x="214" y="100" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="286" y="124" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">97% (n=3)</text>
+<rect x="366" y="100" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="124" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=3)</text>
+<rect x="518" y="100" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="590" y="124" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">67% (n=1)</text>
+<rect x="670" y="100" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="742" y="124" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=2)</text>
+<rect x="826" y="100" width="96" height="40" rx="6" fill="#15803d" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="124" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">95.4%</text>
+<text x="196" y="172" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">rich (531K)</text>
+<rect x="214" y="148" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="286" y="172" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">98% (n=3)</text>
+<rect x="366" y="148" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="172" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=3)</text>
+<rect x="518" y="148" width="144" height="40" rx="6" fill="#c2410c"/>
+<text x="590" y="172" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">32% (n=1)</text>
+<rect x="670" y="148" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="742" y="172" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">90% (n=2)</text>
+<rect x="826" y="148" width="96" height="40" rx="6" fill="#15803d" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="172" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">89.6%</text>
+<text x="196" y="220" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">fastapi (996K)</text>
+<rect x="214" y="196" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="286" y="220" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=3)</text>
+<rect x="366" y="196" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="220" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">99% (n=3)</text>
+<rect x="518" y="196" width="144" height="40" rx="6" fill="#ca8a04"/>
+<text x="590" y="220" text-anchor="middle" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">52% (n=3)</text>
+<rect x="670" y="196" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="742" y="220" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">83% (n=2)</text>
+<rect x="826" y="196" width="96" height="40" rx="6" fill="#4d7c0f" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="220" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">83.5%</text>
+<text x="196" y="268" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">pytest (1.00M)</text>
+<rect x="214" y="244" width="144" height="40" rx="6" fill="#1e293b"/>
+<text x="286" y="268" text-anchor="middle" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">-</text>
+<rect x="366" y="244" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="268" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">98% (n=3)</text>
+<rect x="518" y="244" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="590" y="268" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">98% (n=3)</text>
+<rect x="670" y="244" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="742" y="268" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">80% (n=2)</text>
+<rect x="826" y="244" width="96" height="40" rx="6" fill="#15803d" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="268" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">93.5%</text>
+<text x="196" y="316" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">django-core (1.32M)</text>
+<rect x="214" y="292" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="286" y="316" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">94% (n=2)</text>
+<rect x="366" y="292" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="316" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=2)</text>
+<rect x="518" y="292" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="590" y="316" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">68% (n=2)</text>
+<rect x="670" y="292" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="742" y="316" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">83% (n=2)</text>
+<rect x="826" y="292" width="96" height="40" rx="6" fill="#15803d" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="316" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">86.3%</text>
+<text x="196" y="364" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">trl (1.74M)</text>
+<rect x="214" y="340" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="286" y="364" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">93% (n=2)</text>
+<rect x="366" y="340" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="364" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">89% (n=2)</text>
+<rect x="518" y="340" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="590" y="364" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">98% (n=2)</text>
+<rect x="670" y="340" width="144" height="40" rx="6" fill="#c2410c"/>
+<text x="742" y="364" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">27% (n=2)</text>
+<rect x="826" y="340" width="96" height="40" rx="6" fill="#4d7c0f" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="364" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">76.6%</text>
+<text x="196" y="412" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">pydantic (2.27M)</text>
+<rect x="214" y="388" width="144" height="40" rx="6" fill="#ca8a04"/>
+<text x="286" y="412" text-anchor="middle" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">65% (n=3)</text>
+<rect x="366" y="388" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="412" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">87% (n=3)</text>
+<rect x="518" y="388" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="590" y="412" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">91% (n=3)</text>
+<rect x="670" y="388" width="144" height="40" rx="6" fill="#ca8a04"/>
+<text x="742" y="412" text-anchor="middle" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">57% (n=2)</text>
+<rect x="826" y="388" width="96" height="40" rx="6" fill="#4d7c0f" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="412" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">76.6%</text>
+<text x="196" y="460" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">django-3.4m (2.59M)</text>
+<rect x="214" y="436" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="286" y="460" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">93% (n=2)</text>
+<rect x="366" y="436" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="460" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=1)</text>
+<rect x="518" y="436" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="590" y="460" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">78% (n=2)</text>
+<rect x="670" y="436" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="742" y="460" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=1)</text>
+<rect x="826" y="436" width="96" height="40" rx="6" fill="#15803d" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="460" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">90.2%</text>
+<text x="196" y="508" text-anchor="end" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="12" font-weight="600">django-3.5m (2.67M)</text>
+<rect x="214" y="484" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="286" y="508" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">80% (n=1)</text>
+<rect x="366" y="484" width="144" height="40" rx="6" fill="#15803d"/>
+<text x="438" y="508" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">100% (n=2)</text>
+<rect x="518" y="484" width="144" height="40" rx="6" fill="#4d7c0f"/>
+<text x="590" y="508" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">77% (n=2)</text>
+<rect x="670" y="484" width="144" height="40" rx="6" fill="#ca8a04"/>
+<text x="742" y="508" text-anchor="middle" fill="#111827" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">63% (n=2)</text>
+<rect x="826" y="484" width="96" height="40" rx="6" fill="#4d7c0f" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="874" y="508" text-anchor="middle" fill="#ffffff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">80.0%</text>
+<text x="24" y="564" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Generated by repograph-4m – 100% deterministic Python AST ground-truth F1 across unmodified OSS repositories</text>
+</svg>

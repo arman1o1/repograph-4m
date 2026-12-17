@@ -1,0 +1,380 @@
+{
+  "models": [
+    "subq-savant-1.4"
+  ],
+  "total_runs": 77,
+  "completed_runs": 77,
+  "error_runs": 0,
+  "tokens": {
+    "input_tokens": 108582141,
+    "cached_tokens": 27150848,
+    "cache_hit_rate": 0.25,
+    "output_tokens": 426537,
+    "reasoning_tokens": 418221,
+    "total_tokens": 109008678
+  },
+  "overall": {
+    "exact_match": 0.4675,
+    "mean_f1": 0.8545,
+    "mean_precision": 0.899,
+    "mean_recall": 0.8424
+  },
+  "repos": [
+    "httpx",
+    "rich",
+    "fastapi",
+    "pytest",
+    "django-core",
+    "trl",
+    "pydantic",
+    "django-3.4m",
+    "django-3.5m"
+  ],
+  "families": [
+    "reverse_import_blast",
+    "symbol_importers",
+    "env_var_audit",
+    "top_hub_modules"
+  ],
+  "by_repo": {
+    "httpx": {
+      "count": 9,
+      "file_count": 60,
+      "median_repo_tokens": 144662,
+      "exact_match": 0.5556,
+      "mean_f1": 0.9538,
+      "mean_precision": 0.9943,
+      "mean_recall": 0.9322,
+      "cache_hit_rate": 0.111,
+      "median_ttft_s": 4.679,
+      "input_tokens": 1301948
+    },
+    "rich": {
+      "count": 9,
+      "file_count": 212,
+      "median_repo_tokens": 531408,
+      "exact_match": 0.6667,
+      "mean_f1": 0.8965,
+      "mean_precision": 0.8889,
+      "mean_recall": 0.9399,
+      "cache_hit_rate": 0.0822,
+      "median_ttft_s": 14.505,
+      "input_tokens": 4782645
+    },
+    "fastapi": {
+      "count": 11,
+      "file_count": 1243,
+      "median_repo_tokens": 995903,
+      "exact_match": 0.5455,
+      "mean_f1": 0.8347,
+      "mean_precision": 0.9697,
+      "mean_recall": 0.7863,
+      "cache_hit_rate": 0.0909,
+      "median_ttft_s": 23.487,
+      "input_tokens": 10954914
+    },
+    "pytest": {
+      "count": 8,
+      "file_count": 274,
+      "median_repo_tokens": 1001252,
+      "exact_match": 0.625,
+      "mean_f1": 0.935,
+      "mean_precision": 0.9383,
+      "mean_recall": 0.9327,
+      "cache_hit_rate": 0.125,
+      "median_ttft_s": 21.328,
+      "input_tokens": 8010031
+    },
+    "django-core": {
+      "count": 8,
+      "file_count": 902,
+      "median_repo_tokens": 1315378,
+      "exact_match": 0.375,
+      "mean_f1": 0.8634,
+      "mean_precision": 0.9271,
+      "mean_recall": 0.8289,
+      "cache_hit_rate": 0.25,
+      "median_ttft_s": 30.944,
+      "input_tokens": 10523009
+    },
+    "trl": {
+      "count": 8,
+      "file_count": 365,
+      "median_repo_tokens": 1737619,
+      "exact_match": 0.25,
+      "mean_f1": 0.7664,
+      "mean_precision": 0.8167,
+      "mean_recall": 0.7295,
+      "cache_hit_rate": 0.5,
+      "median_ttft_s": 21.633,
+      "input_tokens": 13900927
+    },
+    "pydantic": {
+      "count": 11,
+      "file_count": 3163,
+      "median_repo_tokens": 2266453,
+      "exact_match": 0.2727,
+      "mean_f1": 0.7665,
+      "mean_precision": 0.8194,
+      "mean_recall": 0.7356,
+      "cache_hit_rate": 0.1818,
+      "median_ttft_s": 58.161,
+      "input_tokens": 24931114
+    },
+    "django-3.4m": {
+      "count": 6,
+      "file_count": 1604,
+      "median_repo_tokens": 2585671,
+      "exact_match": 0.5,
+      "mean_f1": 0.902,
+      "mean_precision": 0.9179,
+      "mean_recall": 0.9028,
+      "cache_hit_rate": 0.3333,
+      "median_ttft_s": 51.276,
+      "input_tokens": 15514031
+    },
+    "django-3.5m": {
+      "count": 7,
+      "file_count": 1659,
+      "median_repo_tokens": 2666215,
+      "exact_match": 0.4286,
+      "mean_f1": 0.8,
+      "mean_precision": 0.8043,
+      "mean_recall": 0.8476,
+      "cache_hit_rate": 0.2857,
+      "median_ttft_s": 55.624,
+      "input_tokens": 18663522
+    }
+  },
+  "by_family": {
+    "reverse_import_blast": {
+      "count": 19,
+      "exact_match": 0.4211,
+      "mean_f1": 0.9059,
+      "mean_precision": 0.9279,
+      "mean_recall": 0.8922
+    },
+    "symbol_importers": {
+      "count": 22,
+      "exact_match": 0.7273,
+      "mean_f1": 0.9686,
+      "mean_precision": 0.998,
+      "mean_recall": 0.9502
+    },
+    "env_var_audit": {
+      "count": 19,
+      "exact_match": 0.2632,
+      "mean_f1": 0.7689,
+      "mean_precision": 0.8931,
+      "mean_recall": 0.755
+    },
+    "top_hub_modules": {
+      "count": 17,
+      "exact_match": 0.4118,
+      "mean_f1": 0.7451,
+      "mean_precision": 0.7451,
+      "mean_recall": 0.7451
+    }
+  },
+  "matrix": {
+    "httpx": {
+      "reverse_import_blast": {
+        "count": 3,
+        "exact_match": 0.0,
+        "mean_f1": 0.9724
+      },
+      "symbol_importers": {
+        "count": 3,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      },
+      "env_var_audit": {
+        "count": 1,
+        "exact_match": 0.0,
+        "mean_f1": 0.6667
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      }
+    },
+    "rich": {
+      "reverse_import_blast": {
+        "count": 3,
+        "exact_match": 0.6667,
+        "mean_f1": 0.9841
+      },
+      "symbol_importers": {
+        "count": 3,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      },
+      "env_var_audit": {
+        "count": 1,
+        "exact_match": 0.0,
+        "mean_f1": 0.3158
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.9
+      }
+    },
+    "fastapi": {
+      "reverse_import_blast": {
+        "count": 3,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      },
+      "symbol_importers": {
+        "count": 3,
+        "exact_match": 0.6667,
+        "mean_f1": 0.9899
+      },
+      "env_var_audit": {
+        "count": 3,
+        "exact_match": 0.0,
+        "mean_f1": 0.5152
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.8334
+      }
+    },
+    "pytest": {
+      "symbol_importers": {
+        "count": 3,
+        "exact_match": 0.6667,
+        "mean_f1": 0.9815
+      },
+      "env_var_audit": {
+        "count": 3,
+        "exact_match": 0.6667,
+        "mean_f1": 0.9785
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.8
+      }
+    },
+    "django-core": {
+      "reverse_import_blast": {
+        "count": 2,
+        "exact_match": 0.0,
+        "mean_f1": 0.9407
+      },
+      "symbol_importers": {
+        "count": 2,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      },
+      "env_var_audit": {
+        "count": 2,
+        "exact_match": 0.0,
+        "mean_f1": 0.6794
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.8334
+      }
+    },
+    "trl": {
+      "reverse_import_blast": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.9285
+      },
+      "symbol_importers": {
+        "count": 2,
+        "exact_match": 0.0,
+        "mean_f1": 0.8857
+      },
+      "env_var_audit": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.9849
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 0.0,
+        "mean_f1": 0.2666
+      }
+    },
+    "pydantic": {
+      "reverse_import_blast": {
+        "count": 3,
+        "exact_match": 0.3333,
+        "mean_f1": 0.6471
+      },
+      "symbol_importers": {
+        "count": 3,
+        "exact_match": 0.3333,
+        "mean_f1": 0.8744
+      },
+      "env_var_audit": {
+        "count": 3,
+        "exact_match": 0.3333,
+        "mean_f1": 0.9111
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 0.0,
+        "mean_f1": 0.5666
+      }
+    },
+    "django-3.4m": {
+      "reverse_import_blast": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.931
+      },
+      "symbol_importers": {
+        "count": 1,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      },
+      "env_var_audit": {
+        "count": 2,
+        "exact_match": 0.0,
+        "mean_f1": 0.775
+      },
+      "top_hub_modules": {
+        "count": 1,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      }
+    },
+    "django-3.5m": {
+      "reverse_import_blast": {
+        "count": 1,
+        "exact_match": 0.0,
+        "mean_f1": 0.8
+      },
+      "symbol_importers": {
+        "count": 2,
+        "exact_match": 1.0,
+        "mean_f1": 1.0
+      },
+      "env_var_audit": {
+        "count": 2,
+        "exact_match": 0.5,
+        "mean_f1": 0.7667
+      },
+      "top_hub_modules": {
+        "count": 2,
+        "exact_match": 0.0,
+        "mean_f1": 0.6333
+      }
+    }
+  },
+  "failure_modes": {
+    "incomplete_recall": 20,
+    "mixed_precision_and_recall_error": 17,
+    "false_positive_overprediction": 3,
+    "complete_miss": 1
+  }
+}

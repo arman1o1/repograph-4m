@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repograph-4m"
+version = "0.1.0"
+description = "Whole-repository Python AST-verified multi-hop codebase reasoning benchmark and CLI for ultra-long-context LLMs (145K to 4M+ tokens)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Arman" }
+]
+keywords = [
+    "llm",
+    "long-context",
+    "codebase",
+    "ast",
+    "benchmark",
+    "static-analysis",
+    "subq-savant",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6.0",
+]
+
+[project.scripts]
+repograph-4m = "repograph4m.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/arman1o1/repograph-4m"
+Repository = "https://github.com/arman1o1/repograph-4m"
+Issues = "https://github.com/arman1o1/repograph-4m/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
